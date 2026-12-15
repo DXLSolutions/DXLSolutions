@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="DXL Solutions: A design and development studio for brands that intend to go further">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E0F14"/>
+      <stop offset="100%" stop-color="#17181F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF3800" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FF3800" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" x2="1">
+      <stop offset="0%" stop-color="#FF3800" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF3800" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FF3800" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <!-- Drifting glow orbs -->
+  <circle cx="980" cy="160" r="190" fill="url(#glow)">
+    <animate attributeName="cx" values="980;1010;980" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="190;215;190" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="180" cy="40" r="120" fill="url(#glow)" opacity="0.5">
+    <animate attributeName="cy" values="40;80;40" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Faint blueprint grid -->
+  <g stroke="#F4EEE5" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M150 0V320M300 0V320M450 0V320M600 0V320M750 0V320M900 0V320M1050 0V320"/>
+  </g>
+
+  <!-- Sweeping signal line -->
+  <rect x="-300" y="0" width="300" height="2" fill="url(#sweep)" opacity="0.9">
+    <animate attributeName="y" values="60;260" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="-300;1200" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Mark: stylised X in a ring -->
+  <g transform="translate(96 112)">
+    <circle cx="40" cy="40" r="46" fill="none" stroke="#FF3800" stroke-width="3" stroke-dasharray="290" stroke-dashoffset="290">
+      <animate attributeName="stroke-dashoffset" from="290" to="0" dur="1.6s" fill="freeze"/>
+    </circle>
+    <path d="M22 22 L58 58 M58 22 L22 58" stroke="#FF3800" stroke-width="6" stroke-linecap="round" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.6s" fill="freeze"/>
+    </path>
+  </g>
+
+  <!-- Wordmark -->
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="800">
+    <text x="212" y="165" font-size="84" fill="#F4EEE5" letter-spacing="-2" opacity="0">
+      DXL Solutions
+      <animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.8s" fill="freeze"/>
+      <animate attributeName="y" from="185" to="165" begin="0.3s" dur="0.8s" fill="freeze"/>
+    </text>
+    <text x="214" y="212" font-size="22" font-weight="400" fill="#FF8A5C" letter-spacing="0.5" opacity="0">
+      A design and development studio for brands that intend to go further.
+      <animate attributeName="opacity" from="0" to="1" begin="0.9s" dur="0.8s" fill="freeze"/>
+    </text>
+    <text x="214" y="252" font-size="14" font-family="Menlo, Consolas, monospace" font-weight="400" fill="#F4EEE5" fill-opacity="0.6" letter-spacing="3" opacity="0">
+      STRATEGY · DESIGN · ENGINEERING · GROWTH  —  KARACHI, PAKISTAN
+      <animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.8s" fill="freeze"/>
+    </text>
+  </g>
+</svg>
