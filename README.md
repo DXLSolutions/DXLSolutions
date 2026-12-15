@@ -119,6 +119,8 @@ Our public repositories will be listed here.
 
 <div align="center">
 
+<img src="assets/brand/dxl-badge.svg" alt="DXL Solutions" width="96"/>
+
 _© DXL Solutions · Karachi, Pakistan_
 
 </div>
